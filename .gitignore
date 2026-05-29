@@ -1,0 +1,4 @@
+FIXES_APPLIED.md
+.env
+vendor/
+*.log
