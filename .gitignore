@@ -2,3 +2,6 @@ FIXES_APPLIED.md
 .env
 vendor/
 *.log
+QUICK_START.txt
+GITHUB_SETUP.md
+HOSTING_GUIDE.md
